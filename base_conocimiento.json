@@ -1,0 +1,34 @@
+{
+  "reglas": [
+    {
+      "nombre": "Botrytis cinerea (Moho gris)",
+      "si": [
+        {"hecho": "sintoma_hoja", "valor": "danada"},
+        {"hecho": "sintoma_hoja", "valor": "cubierta_gris"},
+        {"hecho": "sintoma_petalo_pedunculo", "valor": "color_cafe"},
+        {"hecho": "sintoma_fruto", "valor": "manchas_cafe"},
+        {"hecho": "sintoma_fruto", "valor": "zonas_acuosas"}
+      ],
+      "entonces": "enfermedad"
+    },
+    {
+      "nombre": "Phytophthora cactorum (Pudrición de la corona)",
+      "si": [
+        {"hecho": "sintoma_hoja", "valor": "marchita"},
+        {"hecho": "sintoma_corona", "valor": "manchas_oscuras"},
+        {"hecho": "sintoma_raiz", "valor": "podrida_negra"}
+      ],
+      "entonces": "enfermedad"
+    }
+  ],
+  "hechos": [
+    {"hecho": "sintoma_hoja", "valor": "danada"},
+    {"hecho": "sintoma_hoja", "valor": "cubierta_gris"},
+    {"hecho": "sintoma_petalo_pedunculo", "valor": "color_cafe"},
+    {"hecho": "sintoma_fruto", "valor": "manchas_cafe"},
+    {"hecho": "sintoma_fruto", "valor": "zonas_acuosas"},
+    {"hecho": "sintoma_hoja", "valor": "marchita"},
+    {"hecho": "sintoma_corona", "valor": "manchas_oscuras"},
+    {"hecho": "sintoma_raiz", "valor": "podrida_negra"}
+  ]
+}
